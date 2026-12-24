@@ -20,9 +20,9 @@
 # Latest Blog Posts on [lesterchan.net](https://lesterchan.net)
 
 <!-- BLOG-POST-LIST:START -->
+- [Apple Studio Display &lpar;2026&rpar;](https://lesterchan.net/blog/2026/12/24/apple-studio-display-2026/)
 - [Moving From Flickr To Cloudflare R2](https://lesterchan.net/blog/2026/12/21/moving-from-flickr-to-cloudflare-r2/)
 - [Ugreen Mac Mini Expansion Dock](https://lesterchan.net/blog/2026/12/17/ugreen-mac-mini-expansion-dock/)
 - [Dyson HushJet Purifier Compact HJ10](https://lesterchan.net/blog/2026/12/14/dyson-hushjet-purifier-compact-hj10/)
 - [Apple HomeView](https://lesterchan.net/blog/2026/12/10/apple-homeview/)
-- [Apple TV 4K &lpar;4th Generation&rpar;](https://lesterchan.net/blog/2026/12/07/apple-tv-4k-4th-generation/)
 <!-- BLOG-POST-LIST:END -->
